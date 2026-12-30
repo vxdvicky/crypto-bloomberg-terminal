@@ -28,6 +28,7 @@ A high-density, dark-themed financial terminal dashboard built using **Python** 
 3. Open Crypto_Bloomberg_Terminal.pbix in Power BI Desktop
 
 4. Click Refresh to load latest data
+---
 ## 📈 Key Insights
 - BTC volatility vs altcoin movement
 - Volume spikes aligned with price drops
